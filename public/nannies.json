@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Jane Doe",
+    "location": "New York, NY",
+    "rating": 4.9,
+    "price": 25,
+    "image": "/nanny1.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Mary Poppins",
+    "location": "London, UK",
+    "rating": 5.0,
+    "price": 30,
+    "image": "/nanny2.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Maria von Trapp",
+    "location": "Salzburg, Austria",
+    "rating": 4.8,
+    "price": 28,
+    "image": "/nanny3.jpg"
+  }
+]
